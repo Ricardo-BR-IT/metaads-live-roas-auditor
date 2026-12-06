@@ -1,0 +1,28 @@
+{
+  "slug": "metaads-live-roas-auditor",
+  "name": "MetaAds Live ROAS Auditor",
+  "platform": "chrome_extension",
+  "niche": "Chrome Web Store (Manifest V3 Side Panel) • Social Ads ROI",
+  "pitch_summary": "Pulls spend, conversion, and revenue data via the Meta Graph API to compute real‑time ROAS, CPA and profit per ad set, cutting manual reporting time by 90% and surfacing up to 15% hidden profit leakage.",
+  "price_display": "$129/mo",
+  "actions": [
+    "fetch_ad_spend",
+    "compute_roas",
+    "alert_budget_overrun"
+  ],
+  "sample_payload": {
+    "ad_account_id": "act_1234567890",
+    "start_date": "2024-11-01",
+    "end_date": "2024-11-30",
+    "conversion_value": 45230.75,
+    "currency": "USD",
+    "budget_alert_threshold": 0.85,
+    "include_inactive_sets": false
+  },
+  "scopes": [
+    "identity",
+    "sidePanel",
+    "storage"
+  ],
+  "payment_url": "https://buy.stripe.com/9B6dRb2VP4pYfcE8ob9N027"
+}
